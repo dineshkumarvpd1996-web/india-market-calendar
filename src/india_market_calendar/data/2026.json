@@ -1,0 +1,81 @@
+{
+  "year": 2026,
+  "sources": [
+    "NSE circular NSE/FAOP/71777 (12 Dec 2025) and later addition of 15 Jan 2026",
+    "MCX circular MCX/TRD/636/2025 (15 Dec 2025)",
+    "MCX circular MCX/TRD/590/2026 (19 Oct 2026) - Muhurat trading",
+    "NSE/BSE Muhurat trading circulars, Oct 2026"
+  ],
+  "NSE": {
+    "holidays": [
+      {"date": "2026-01-15", "name": "Municipal Corporation Election in Maharashtra"},
+      {"date": "2026-01-26", "name": "Republic Day"},
+      {"date": "2026-03-03", "name": "Holi"},
+      {"date": "2026-03-26", "name": "Shri Ram Navami"},
+      {"date": "2026-03-31", "name": "Shri Mahavir Jayanti"},
+      {"date": "2026-04-03", "name": "Good Friday"},
+      {"date": "2026-04-14", "name": "Dr. Baba Saheb Ambedkar Jayanti"},
+      {"date": "2026-05-01", "name": "Maharashtra Day"},
+      {"date": "2026-05-28", "name": "Bakri Id (Id-Ul-Zuha)"},
+      {"date": "2026-06-26", "name": "Moharram"},
+      {"date": "2026-09-14", "name": "Ganesh Chaturthi"},
+      {"date": "2026-10-02", "name": "Mahatma Gandhi Jayanti"},
+      {"date": "2026-10-20", "name": "Dussehra"},
+      {"date": "2026-11-10", "name": "Diwali Balipratipada"},
+      {"date": "2026-11-24", "name": "Prakash Gurpurb Sri Guru Nanak Dev"},
+      {"date": "2026-12-25", "name": "Christmas"}
+    ],
+    "special_sessions": [
+      {"date": "2026-02-01", "name": "Union Budget special session", "start": "09:15", "end": "15:30"},
+      {"date": "2026-11-08", "name": "Muhurat Trading (Diwali Laxmi Pujan)", "start": "14:20", "end": "15:30"}
+    ]
+  },
+  "BSE": {
+    "holidays": [
+      {"date": "2026-01-15", "name": "Municipal Corporation Election in Maharashtra"},
+      {"date": "2026-01-26", "name": "Republic Day"},
+      {"date": "2026-03-03", "name": "Holi"},
+      {"date": "2026-03-26", "name": "Shri Ram Navami"},
+      {"date": "2026-03-31", "name": "Shri Mahavir Jayanti"},
+      {"date": "2026-04-03", "name": "Good Friday"},
+      {"date": "2026-04-14", "name": "Dr. Baba Saheb Ambedkar Jayanti"},
+      {"date": "2026-05-01", "name": "Maharashtra Day"},
+      {"date": "2026-05-28", "name": "Bakri Id (Id-Ul-Zuha)"},
+      {"date": "2026-06-26", "name": "Moharram"},
+      {"date": "2026-09-14", "name": "Ganesh Chaturthi"},
+      {"date": "2026-10-02", "name": "Mahatma Gandhi Jayanti"},
+      {"date": "2026-10-20", "name": "Dussehra"},
+      {"date": "2026-11-10", "name": "Diwali Balipratipada"},
+      {"date": "2026-11-24", "name": "Prakash Gurpurb Sri Guru Nanak Dev"},
+      {"date": "2026-12-25", "name": "Christmas"}
+    ],
+    "special_sessions": [
+      {"date": "2026-02-01", "name": "Union Budget special session", "start": "09:15", "end": "15:30"},
+      {"date": "2026-11-08", "name": "Muhurat Trading (Diwali Laxmi Pujan)", "start": "14:20", "end": "15:30"}
+    ]
+  },
+  "MCX": {
+    "holidays": [
+      {"date": "2026-01-01", "name": "New Year Day", "morning": "open", "evening": "closed"},
+      {"date": "2026-01-15", "name": "Municipal Corporation Election in Maharashtra", "morning": "closed", "evening": "open"},
+      {"date": "2026-01-26", "name": "Republic Day", "morning": "closed", "evening": "closed"},
+      {"date": "2026-03-03", "name": "Holi", "morning": "closed", "evening": "open"},
+      {"date": "2026-03-26", "name": "Shri Ram Navami", "morning": "closed", "evening": "open"},
+      {"date": "2026-03-31", "name": "Shri Mahavir Jayanti", "morning": "closed", "evening": "open"},
+      {"date": "2026-04-03", "name": "Good Friday", "morning": "closed", "evening": "closed"},
+      {"date": "2026-04-14", "name": "Dr. Baba Saheb Ambedkar Jayanti", "morning": "closed", "evening": "open"},
+      {"date": "2026-05-01", "name": "Maharashtra Day", "morning": "closed", "evening": "open"},
+      {"date": "2026-05-28", "name": "Bakri Id (Id-Ul-Zuha)", "morning": "closed", "evening": "open"},
+      {"date": "2026-06-26", "name": "Moharram", "morning": "closed", "evening": "open"},
+      {"date": "2026-09-14", "name": "Ganesh Chaturthi", "morning": "closed", "evening": "open"},
+      {"date": "2026-10-02", "name": "Mahatma Gandhi Jayanti", "morning": "closed", "evening": "closed"},
+      {"date": "2026-10-20", "name": "Dussehra", "morning": "closed", "evening": "open"},
+      {"date": "2026-11-10", "name": "Diwali Balipratipada", "morning": "closed", "evening": "open"},
+      {"date": "2026-11-24", "name": "Guru Nanak Jayanti", "morning": "closed", "evening": "open"},
+      {"date": "2026-12-25", "name": "Christmas", "morning": "closed", "evening": "closed"}
+    ],
+    "special_sessions": [
+      {"date": "2026-11-08", "name": "Muhurat Trading (Diwali Laxmi Pujan)", "start": "14:20", "end": "15:30"}
+    ]
+  }
+}
